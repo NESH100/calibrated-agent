@@ -8,3 +8,5 @@ def test_three_fields():
     assert facts["buyer_name"] == "Stadtwerke Konstanz GmbH"
     assert facts["deadline"] == "2027-01-11"
     assert facts["price_weight"] == 70.0
+
+    
