@@ -10,5 +10,3 @@ def test_three_fields():
     assert facts["price_weight"] == 70.0
 
     
-
-    
