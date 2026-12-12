@@ -10,6 +10,5 @@ def test_three_fields():
     assert facts["deadline"] == "2027-01-11"
     assert facts["price_weight"] == 70.0
 
-    
 
 
