@@ -1,6 +1,7 @@
 from pathlib import Path
 from calibrated_agent.parse import parse_notice
 
+
 FIXTURE = Path(__file__).parent / "fixtures" / "845925-2026.xml"
 
 def test_three_fields():
@@ -11,4 +12,4 @@ def test_three_fields():
 
     
 
-    
+
